@@ -1,16 +1,16 @@
-## Anti-swear:
+## Anti-swear
 * waypoint.cursewords.bypass
 * waypoint.cursewords.alert
 
-## Broadcast:
+## Broadcast
 * waypoint.broadcast
 
-## Mutechat:
+## Mutechat
 * waypoint.mutechat
 * waypoint.mutechat.bypass
 
-## Clearchat:
+## Clearchat
 * waypoint.clearchat
 
-## Countdown:
+## Countdown
 * waypoint.countdown
