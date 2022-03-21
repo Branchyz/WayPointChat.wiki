@@ -2,4 +2,4 @@
 
 Welcome to the WayPointChat wiki.
 
-**W.O.P**
+**W.I.P**
