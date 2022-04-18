@@ -14,3 +14,6 @@
 
 ## Countdown
 * waypoint.countdown
+
+## Other
+* waypoint.version
